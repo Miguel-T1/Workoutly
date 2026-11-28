@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Workoutly.Api/Workoutly.Api.csproj" />
+    <Project Path="src/Workoutly.Mobile/Workoutly.Mobile.csproj" />
+  </Folder>
+</Solution>

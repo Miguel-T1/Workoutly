@@ -1,0 +1,7 @@
+.env
+.local/
+bin/
+obj/
+.vs/
+__MACOSX/
+.DS_Store
